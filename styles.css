@@ -4,3 +4,6 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 /* Stratum brand mark */
 .brandmark{display:block;width:48px;height:48px;object-fit:contain;flex:0 0 48px}.footbrand .brandmark{width:46px;height:46px;flex-basis:46px}
+
+/* Official uploaded Stratum logo */
+.brand{gap:0}.official-logo{display:block;width:82px;height:74px;object-fit:contain;flex:0 0 auto}.footbrand .official-logo{width:82px;height:74px}
