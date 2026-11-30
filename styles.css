@@ -7,3 +7,7 @@
 
 /* Official uploaded Stratum logo */
 .brand{gap:0}.official-logo{display:block;width:82px;height:74px;object-fit:contain;flex:0 0 auto}.footbrand .official-logo{width:82px;height:74px}
+
+/* Hero image replacement */
+.hero-photo{position:relative;overflow:hidden;border:1px solid #c8a45d80;box-shadow:22px 24px 0 #0002;transform:rotate(1deg);margin:15px 5px 25px 15px;background:#102b49}.hero-photo img{display:block;width:100%;height:390px;object-fit:cover;object-position:center}.photo-caption{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;gap:12px;padding:12px 15px;background:linear-gradient(transparent,#07172bdf);color:#f0d9a8;font-size:8px;letter-spacing:.13em;font-weight:700}.brand .official-logo{max-width:100%;}
+@media(max-width:900px){.hero-photo img{height:340px}}@media(max-width:600px){.hero-photo{margin:15px 5px 35px}.hero-photo img{height:260px}}
