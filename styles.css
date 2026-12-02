@@ -78,3 +78,60 @@
  .services-left-grid{grid-template-columns:1fr!important;grid-template-rows:none!important}
  .services-layout>.software-feature{min-height:210px!important}
 }
+
+/* Complete website refresh: AI collaboration, modern content sections and responsive layouts */
+:root{--navy:#0b1d35;--navy2:#102b49;--gold:#c8a45d;--gold2:#e0c58c}
+.nav nav{gap:23px}.nav nav a{white-space:nowrap}
+.hero h1{max-width:680px}.hero .lead{max-width:610px}
+.services-layout{display:grid!important;grid-template-columns:minmax(0,2fr) minmax(280px,1fr)!important;gap:1px!important;background:#dfe4e9!important;border:1px solid #dfe4e9!important;align-items:stretch!important}
+.services-left-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(230px,1fr))!important;gap:1px!important;background:#dfe4e9!important;min-width:0!important}
+.services-left-grid>.card{min-width:0!important;min-height:230px!important}
+.services-layout>.software-feature{min-width:0!important;min-height:100%!important;background:var(--navy)!important;color:white!important;display:flex!important;flex-direction:column!important;justify-content:center!important;padding:36px!important}
+.services-layout>.software-feature>span{color:#d7c08f!important}
+.services-layout>.software-feature h3{color:#fff!important;font-size:clamp(19px,2vw,25px)!important;line-height:1.35!important}
+.services-layout>.software-feature p{color:#c3cedb!important;max-width:350px!important}
+.services-layout>.software-feature>a{color:var(--gold2)!important}
+.feature-kicker{font-size:9px;letter-spacing:.16em;font-weight:700;color:var(--gold2);margin-top:24px}
+.service-note{font-size:11px;color:#748194;margin:15px 0 0}
+.ai-section{background:linear-gradient(135deg,#0b1d35,#143657);color:#fff}
+.ai-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:85px;align-items:start}
+.ai-section h2{font:700 clamp(36px,4vw,49px)/1.17 var(--display);letter-spacing:-.05em;color:#fff;margin:22px 0}
+.ai-section h2 em{font-style:normal;color:var(--gold2)}
+.ai-intro{font-size:14px;line-height:1.9;color:#c0ccda;max-width:450px;margin-bottom:28px}
+.ai-benefits{border-top:1px solid #ffffff32}
+.ai-benefit{display:grid;grid-template-columns:42px 1fr;gap:17px;padding:21px 0;border-bottom:1px solid #ffffff32}
+.ai-benefit>b{font:700 15px var(--display);color:var(--gold2)}
+.ai-benefit h3{font:700 16px var(--display);margin:0 0 5px;color:#fff}
+.ai-benefit p{font-size:12px;line-height:1.75;color:#b9c6d5;margin:0;max-width:570px}
+.ai-footnote{font-size:10px;color:#9eafc1;margin-top:28px;line-height:1.7}
+.cap-callout{border-left:3px solid var(--gold);padding:15px 18px;background:#f5f2eb;margin-top:28px}
+.cap-callout b{font:700 13px var(--display);color:var(--navy)}
+.cap-callout p{font-size:11px;line-height:1.75;color:#697789;margin:5px 0 0}
+.value-section{background:#fff}
+.value-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#dfe4e9;border:1px solid #dfe4e9}
+.value-grid>div{background:#fff;padding:25px 22px;min-height:170px}
+.value-grid b{font:700 15px var(--display);color:var(--navy)}
+.value-grid p{font-size:11px;line-height:1.75;color:#748194;margin:10px 0 0}
+#capabilities .toolpanels .panel{background:#fff}
+#capabilities .tags span{border:1px solid #e5e9ed}
+#contact form{border-top:3px solid var(--gold)}
+@media(max-width:1050px){.nav nav{gap:14px;font-size:11px}.ai-grid{gap:45px}}
+@media(max-width:900px){
+ .services-layout{grid-template-columns:minmax(0,1.65fr) minmax(230px,1fr)!important}
+ .services-left-grid{grid-template-rows:repeat(2,minmax(245px,1fr))!important}
+ .services-left-grid>.card{min-height:245px!important}
+ .services-layout>.software-feature{padding:25px!important}
+ .ai-grid{grid-template-columns:1fr;gap:35px}
+ .value-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:680px){
+ .nav nav{gap:0}
+ .services-layout{grid-template-columns:1fr!important}
+ .services-left-grid{grid-template-columns:1fr!important;grid-template-rows:none!important}
+ .services-left-grid>.card{min-height:190px!important}
+ .services-layout>.software-feature{min-height:245px!important}
+ .ai-grid{grid-template-columns:1fr}
+ .value-grid{grid-template-columns:1fr}
+ .ai-benefit{grid-template-columns:32px 1fr}
+ .ai-section{padding:70px 0}
+}
