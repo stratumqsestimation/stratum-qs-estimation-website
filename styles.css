@@ -18,3 +18,24 @@
 /* Align region selector and optional contact number as a paired form row */
 .phone-row{align-items:end}.phone-row>div{min-width:0}.phone-row label{margin:13px 0 5px}.phone-row select,.phone-row input{height:43px}
 @media(max-width:680px){.phone-row{grid-template-columns:1fr;gap:0}}
+
+/* Services layout: four consistent tiles on the left, featured software service spanning the right */
+.cards{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(218px,1fr))}
+.cards .card:nth-child(1){grid-column:1;grid-row:1}
+.cards .card:nth-child(2){grid-column:2;grid-row:1}
+.cards .card:nth-child(3){grid-column:1;grid-row:2}
+.cards .card:nth-child(4){grid-column:2;grid-row:2}
+.cards .software-highlight{grid-column:3;grid-row:1 / span 2;background:var(--navy);min-height:0;display:flex;flex-direction:column;justify-content:center;padding:34px}
+.cards .software-highlight>span{color:#d7c08f}
+.cards .software-highlight h3{color:white;font-size:19px}
+.cards .software-highlight p{color:#c3cedb;max-width:340px}
+.cards .software-highlight>a{color:var(--gold2)}
+@media(max-width:900px){
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}
+ .cards .card:nth-child(n){grid-column:auto;grid-row:auto}
+ .cards .software-highlight{grid-column:1 / -1;min-height:220px}
+}
+@media(max-width:680px){
+ .cards{grid-template-columns:1fr}
+ .cards .software-highlight{grid-column:auto;min-height:210px}
+}
