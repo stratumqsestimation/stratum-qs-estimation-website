@@ -14,3 +14,7 @@
 
 /* LinkedIn is the only social/contact option alongside email */
 .contactitems .linkedin-contact>b{background:#e8eef5;color:#0a66c2;font:800 15px Arial,sans-serif;border-radius:2px}.contactitems .linkedin-contact strong{color:#0a66c2}.contactitems .linkedin-contact:hover strong{text-decoration:underline}
+
+/* Align region selector and optional contact number as a paired form row */
+.phone-row{align-items:end}.phone-row>div{min-width:0}.phone-row label{margin:13px 0 5px}.phone-row select,.phone-row input{height:43px}
+@media(max-width:680px){.phone-row{grid-template-columns:1fr;gap:0}}
