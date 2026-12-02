@@ -141,3 +141,8 @@
 #approach .approachgrid>div:first-child h2,
 #approach .approachgrid>div:first-child h2:not(em){color:#ffffff!important;opacity:1!important;visibility:visible!important}
 #approach .approachgrid>div:first-child h2 em{display:inline;color:#e0c58c!important;opacity:1!important;visibility:visible!important}
+
+/* Explicitly render both lines of the delivery-approach heading */
+#approach .approach-heading{display:block!important;color:#fff!important;font-size:clamp(34px,4vw,47px)!important;line-height:1.2!important;opacity:1!important;visibility:visible!important}
+#approach .approach-heading .approach-heading-main{display:block!important;color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;visibility:visible!important}
+#approach .approach-heading em{display:block!important;color:#e0c58c!important;-webkit-text-fill-color:#e0c58c!important;font-style:normal!important;opacity:1!important;visibility:visible!important}
